@@ -1,4 +1,3 @@
-# Vaishnavi-Perka
 # Hi, I'm Vaishnavi Perka 👋
 
 **Data Analyst · Business Analyst · MS Data Science @ Michigan Tech**
@@ -17,11 +16,13 @@ I transform raw data into clear, actionable insights. Currently completing my Ma
 **Data & Analytics**
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
 **Visualization & BI**
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat&logo=powerbi&logoColor=black)
 
 **Tools & Project Management**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
@@ -35,19 +36,28 @@ I transform raw data into clear, actionable insights. Currently completing my Ma
 
 | Project | Description | Stack | Status |
 |---|---|---|---|
-| [Customer Behavior & Brand Analytics](https://github.com/VaishnaviPerka/customer-brand-analytics) | Brand switching analysis, repurchase rates, Power BI dashboards | Power BI, DAX, Excel, EDA | 🟡 Ongoing |
-| [Predictive Modeling Pipeline](https://github.com/VaishnaviPerka/predictive-modeling-pipeline) | 7 classification models on 100K+ records, ~77% accuracy | Python, R, caret, Jira | ✅ Complete |
-| [EV Charging Station Recommendation](https://github.com/VaishnaviPerka/ev-charging-recommendation) | Route-based EV charging system, 20–30% travel time reduction | Python, Geospatial, Optimization | ✅ Complete |
-| [Real-Time Translation App](https://github.com/VaishnaviPerka/realtime-translation-app) | English↔Spanish/Hindi NLP translation with beam search decoding | Python, NLP, Beam Search | ✅ Complete |
+| [Customer Behavior & Brand Analytics](https://github.com/VaishnaviPerka/customer-brand-analytics) | Brand switching analysis, repurchase rates & Power BI dashboards | Power BI, DAX, Excel, EDA | 🟡 Ongoing |
+| [Flight Delay Prediction](https://github.com/VaishnaviPerka/flight-delay-prediction) | 12 classification models on 155K+ flight records — Naive Bayes best with 77% accuracy | R, caret, tidymodels, 10-fold CV | ✅ Complete |
+| [ChargeWise — EV Charging Recommendation](https://github.com/VaishnaviPerka/ev-charging-recommendation) | Web app for EV station search, route optimization & real-time traffic detection | TomTom API, GIS, HTML/CSS/JS | ✅ Complete |
+| [Real-Time Translation App](https://github.com/VaishnaviPerka/realtime-translation-app) | 3-task NLP suite — Transformer beam search (EN→ES), audio translation (EN→HI), error detection | Python, TensorFlow, SpeechRecognition | ✅ Complete |
+| [Sentiment Analysis with R](https://github.com/VaishnaviPerka/sentiment-analysis-r) | NLP teaching notebook — AFINN lexicon sentiment pipeline on real social media data | R, tidytext, dplyr, AFINN | ✅ Complete |
 
 ---
 
 ## 💼 Experience
 
-- 🔬 **Research Assistant** — College of Business, Michigan Tech *(Feb–May 2025)*
-  - NLP-based sentiment analysis in R using AFINN lexicon
 - 🎓 **Teaching Assistant** — Dept. of Physics, Michigan Tech *(Sep 2025–Present)*
-  - Lab instruction, mentoring, student support
+  - Lab instruction, student mentoring, and support
+- 🔬 **Research Assistant** — College of Business, Michigan Tech *(Feb–May 2025)*
+  - Built NLP sentiment analysis pipeline in R using AFINN lexicon
+  - Text cleaning, tokenization, stop-word removal, and data storytelling
+
+---
+
+## 🎓 Education
+
+**Michigan Technological University** — M.S. Data Science *(Aug 2024 – May 2026)*  
+Houghton, Michigan · OPT-eligible upon graduation
 
 ---
 
