@@ -147,12 +147,12 @@
   /* PROFILE PHOTO */
   .hero-photo { flex-shrink: 0; }
   .photo-frame {
-    width: 260px; height: 310px;
-    border-radius: 140px 140px 100px 100px;
+    width: 320px; height: 380px;
+    border-radius: 170px 170px 120px 120px;
     overflow: hidden;
-    border: 4px solid var(--accent-light);
-    box-shadow: 0 20px 60px rgba(45,80,22,0.15);
-    background: var(--accent-light);
+    border: 5px solid var(--accent-light);
+    box-shadow: 0 30px 80px rgba(45,80,22,0.18), 0 0 0 12px rgba(45,80,22,0.06), 0 0 0 24px rgba(45,80,22,0.03);
+    background: linear-gradient(160deg, #e8f5d6 0%, #d4eabc 50%, #c8e4a8 100%);
     display: flex; align-items: center; justify-content: center;
     position: relative;
   }
@@ -160,21 +160,31 @@
     width: 100%; height: 100%;
     object-fit: cover;
     object-position: center top;
+    position: relative; z-index: 1;
   }
-  .photo-placeholder {
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    gap: 0.75rem; padding: 2rem; text-align: center;
-  }
-  .photo-initials {
-    width: 80px; height: 80px;
+  .photo-wrap { position: relative; display: inline-block; }
+  .photo-wrap::after {
+    content: '';
+    position: absolute;
+    bottom: -20px; right: -20px;
+    width: 100px; height: 100px;
+    background-image: radial-gradient(circle, var(--accent-mid) 1.5px, transparent 1.5px);
+    background-size: 12px 12px;
+    opacity: 0.35;
+    z-index: -1;
     border-radius: 50%;
-    background: var(--accent);
-    color: #fff;
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.8rem;
-    display: flex; align-items: center; justify-content: center;
   }
-  .photo-placeholder p { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+  .photo-wrap::before {
+    content: '';
+    position: absolute;
+    top: -15px; left: -15px;
+    width: 70px; height: 70px;
+    background-image: radial-gradient(circle, var(--accent) 1.5px, transparent 1.5px);
+    background-size: 10px 10px;
+    opacity: 0.25;
+    z-index: -1;
+    border-radius: 50%;
+  }
 
   /* SECTION */
   section { padding: 5rem 2.5rem; }
@@ -351,8 +361,11 @@
 
     <!-- PROFILE PHOTO -->
     <div class="hero-photo">
-      <div class="photo-frame">
-        <img src="photo.png" alt="Vaishnavi Perka">
+      <div class="photo-wrap">
+        <div class="photo-frame">
+          <img src="photo.png" alt="Vaishnavi Perka"
+            onerror="this.style.display='none'; this.parentElement.innerHTML += '<div style=\'width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;\'><div style=\'font-family:DM Serif Display,serif;font-size:5rem;color:#2D5016;opacity:0.5;\'>VP</div><p style=\'font-size:0.8rem;color:#6B6560;text-align:center;padding:0 1rem;\'>Vaishnavi Perka<br>Data Analyst</p></div>'">
+        </div>
       </div>
     </div>
   </div>
